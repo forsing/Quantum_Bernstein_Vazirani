@@ -24,9 +24,9 @@ set_num_threads(4)
  
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_2986.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_plus_1742.csv"),
+    Path("/data/loto7_4728_k95.csv"),
+    Path("/data/loto7_4728_k95_loto_2986.csv"),
+    Path("/data/loto7_4728_k95_loto_plus_1742.csv"),
 )
 
 
@@ -984,7 +984,7 @@ Ucenje modela za test.
 Test NLL: 16.548803
 Zavrsno ucenje: svi istorijski prelazi.
 Pretraga NEXT: svih 15380937 kombinacija.
-NEXT: [6, 9, 10, 16, 21, 28, 31]
+NEXT: [6, x, 10, y, 21, z, 31]
 
 CSV: loto7_4728_k95_loto_2986.csv
 Ucenje faznog oracle-a: reg=0.01.
@@ -994,7 +994,7 @@ Ucenje modela za test.
 Test NLL: 16.550187
 Zavrsno ucenje: svi istorijski prelazi.
 Pretraga NEXT: svih 15380937 kombinacija.
-NEXT: [2, 5, 13, 14, 16, 24, 25]
+NEXT: [2, x, 13, y, 16, z, 25]
 
 CSV: loto7_4728_k95_loto_plus_1742.csv
 Ucenje faznog oracle-a: reg=0.01.
@@ -1004,7 +1004,7 @@ Ucenje modela za test.
 Test NLL: 16.546978
 Zavrsno ucenje: svi istorijski prelazi.
 Pretraga NEXT: svih 15380937 kombinacija.
-NEXT: [3, 4, 6, 24, 28, 29, 33]
+NEXT: [3, x, 6, y, 28, z, 33]
 """
 
 
